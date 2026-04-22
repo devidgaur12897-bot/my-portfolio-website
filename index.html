@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prem | Web Developer</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial, sans-serif;}
+body{background:#232a0f;color:white;}
+header{background:#343b1e;padding:20px;text-align:center;}
+header h1{font-size:28px;color:#f838cf;}
+nav a{margin:0 10px;color:white;text-decoration:none;}
+section{padding:40px;text-align:center;}
+#about p{max-width:600px;margin:auto;}
+.projects{display:flex;flex-wrap:wrap;justify-content:center;gap:20px;}
+.card{background:#1e293b;padding:20px;border-radius:10px;width:250px;transition:0.3s;}
+.card:hover{transform:scale(1.05);}
+.card img{width:100%;border-radius:10px;}
+.skills span{display:inline-block;background:#38bdf8;color:black;padding:10px;margin:5px;border-radius:5px;}
+form input,form textarea{width:80%;padding:10px;margin:10px;border:none;border-radius:5px;}
+button{padding:10px 20px;background:#38bdf8;border:none;border-radius:5px;cursor:pointer;}
+footer{background:#1e293b;text-align:center;padding:10px;margin-top:20px;}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Prem - Web Developer</h1>
+<nav>
+<a href="#about">About</a>
+<a href="#projects">Projects</a>
+<a href="#skills">Skills</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section id="about">
+<h2>About Me</h2>
+<p>Hi, I'm Prem, a passionate Frontend Developer. I create modern, responsive and user-friendly websites using HTML, CSS and JavaScript.</p>
+</section>
+
+<section id="projects">
+<h2>My Projects</h2>
+<div class="projects">
+<div class="card">
+<img src="https://via.placeholder.com/250" alt="project">
+<h3>Landing Page</h3>
+<p>Responsive business website</p>
+</div>
+<div class="card">
+<img src="https://via.placeholder.com/250" alt="project">
+<h3>Festival Website</h3>
+<p>Navratri celebration page</p>
+</div>
+<div class="card">
+<img src="https://via.placeholder.com/250" alt="project">
+<h3>Portfolio</h3>
+<p>Personal portfolio design</p>
+</div>
+</div>
+</section>
+
+<section id="skills">
+<h2>My Skills</h2>
+<div class="skills">
+<span>HTML</span>
+<span>CSS</span>
+<span>JavaScript</span>
+<span>Responsive Design</span>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact Me</h2>
+<form>
+<input type="text" placeholder="Your Name" required><br>
+<input type="email" placeholder="Your Email" required><br>
+<textarea rows="5" placeholder="Your Message"></textarea><br>
+<button type="submit">Send</button>
+</form>
+</section>
+
+<footer>
+<p>© 2026 Prem | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
